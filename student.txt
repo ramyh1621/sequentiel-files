@@ -1,0 +1,11 @@
+
+---------------------
+The student number 1 
+The name abdou hmed 
+ the ID : 123 
+ the average : 13.45
+---------------------
+The student number 2 
+The name ana ramy 
+ the ID : 124 
+ the average : 14.87
